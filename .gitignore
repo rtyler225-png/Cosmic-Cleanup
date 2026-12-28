@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+build/
+dist/
+*.exe
+*.spec
+data/logs/
+data/profiles/
+reports/
+.env
+.idea/
+.vscode/
